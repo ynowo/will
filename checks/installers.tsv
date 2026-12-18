@@ -1,0 +1,9 @@
+setup	component	size	literal_unfiltered_match	zip_component_sha256
+will-setup-x64-1.4.14.exe	data/app.so	8733616	True	55c278355fda42f5aa6d0422a191cad33c161a8ddd06229af902fe78e5320628
+will-setup-x64-1.4.14.exe	data/flutter_assets/assets/licenses/routing-sources.zip	5989566	True	29d468ba631cf606e3ed2b718ac64621254c533fc7796a576f53332fbcf3522e
+will-setup-x64-1.4.14.exe	data/flutter_assets/assets/licenses/routing.txt	3732	True	a765f864ad163b9f3102fe40c96c20f412c632c185d7be046dd0796bc3e14bdf
+will-setup-x64-1.4.14.exe	core/geoip.dat	23491869	True	fcfa957050d9ac0fa83f320487e5143baeda14e1894207b40c32ed8517a78c1c
+will-setup-x64-1.4.14.exe	core/geosite.dat	5158948	True	b198f4aa17e9a76f92e17c2d9873ea589b96f5fe793aa249fb6b2c11b5765912
+will-setup-x64-1.4.14.exe	data/flutter_assets/NOTICES.Z	117037	True	c436d4cf8fe854db78a7008ef3409f3613758034d5c77c4823d49aa688736a09
+will-setup-x64-1.4.14.exe	data/flutter_assets/assets/licenses/will-core.txt	769358	True	f299841b913ee35749608e40b1293f1c8ce5a92031d46a09dbaf8049603a41e4
+will-setup-x64-1.4.14.exe	core/will-core.exe	24568832	False	43f497738be7a023a1b3025b258f3b7454a68fa856ca2d78f4a637cbd7b979d0

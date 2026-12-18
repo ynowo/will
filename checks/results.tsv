@@ -1,0 +1,820 @@
+package	member	check	result
+android64	AndroidManifest.xml	name	space.willvpn.client
+android64	AndroidManifest.xml	versionName	1.3.19
+android64	AndroidManifest.xml	versionCode	2341
+android64	lib/arm64-v8a/libapp.so	sha256	a4ae8ed8fc776b29440f417a0fa2e71448d7820ccf679010cc233fc7783fc824
+android64	lib/arm64-v8a/libapp.so	2.1 package:will/	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZipPieceDownload	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZipLayout	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZipEnd	0
+android64	lib/arm64-v8a/libapp.so	2.2 getInstalledApk	0
+android64	lib/arm64-v8a/libapp.so	2.2 UpdateDownloadService	0
+android64	lib/arm64-v8a/libapp.so	2.2 nativeAvoidEfficiencyCores	0
+android64	lib/arm64-v8a/libapp.so	2.2 avoidEfficiencyCores	0
+android64	lib/arm64-v8a/libapp.so	2.2 cpuinfo_max_freq	0
+android64	lib/arm64-v8a/libapp.so	2.2 sched_setaffinity	0
+android64	lib/arm64-v8a/libapp.so	2.2 qs_direct_start_blocked_on_v2	0
+android64	lib/arm64-v8a/libapp.so	2.2 startAcceptedAt	0
+android64	lib/arm64-v8a/libapp.so	2.2 appLogShareFile	0
+android64	lib/arm64-v8a/libapp.so	2.2 startUpdateDownload	0
+android64	lib/arm64-v8a/libapp.so	2.2 updateDownloadProgress	0
+android64	lib/arm64-v8a/libapp.so	2.2 stopUpdateDownload	0
+android64	lib/arm64-v8a/libapp.so	2.2 cancelUpdateNotice	0
+android64	lib/arm64-v8a/libapp.so	2.2 showUpdateNotice	0
+android64	lib/arm64-v8a/libapp.so	2.3 LegacyNames	0
+android64	lib/arm64-v8a/libapp.so	2.3 keqdis_	0
+android64	lib/arm64-v8a/libapp.so	2.3 keqtun0	0
+android64	lib/arm64-v8a/libapp.so	2.3 keqrnel.exe	0
+android64	lib/arm64-v8a/libapp.so	2.3 wireproxy.exe	0
+android64	lib/arm64-v8a/libapp.so	2.3 ApplySystemProxy	0
+android64	lib/arm64-v8a/libapp.so	2.3 WriteConnectionSettingsBlob	0
+android64	lib/arm64-v8a/libapp.so	2.3 libxray.so	0
+android64	lib/arm64-v8a/libapp.so	2.3 libmihomo.so	0
+android64	lib/arm64-v8a/libapp.so	6.2 lavender_milk	1
+android64	lib/arm64-v8a/libapp.so	6.2 pumpkin_night	1
+android64	lib/arm64-v8a/libapp.so	6.2 sakura_sky	1
+android64	lib/arm64-v8a/libapp.so	6.2 mldsa65Verify	1
+android64	lib/arm64-v8a/libapp.so	6.2 finalmask	1
+android64	lib/arm64-v8a/libapp.so	6.2 dialerProxy	1
+android64	lib/arm64-v8a/libapp.so	6.2 hysteriaSettings	1
+android64	lib/arm64-v8a/libapp.so	6.2 xtls-rprx-vision	1
+android64	lib/arm64-v8a/libapp.so	6.2 UseIP	1
+android64	lib/arm64-v8a/libapp.so	6.2 tun-other-vpn	1
+android64	lib/arm64-v8a/libapp.so	6.2 outside-vpn	1
+android64	lib/arm64-v8a/libapp.so	6.2 chain-	1
+android64	lib/arm64-v8a/libapp.so	6.2 adsrvr.org	1
+android64	lib/arm64-v8a/libapp.so	6.2 criteo.com	1
+android64	lib/arm64-v8a/libapp.so	6.2 criteo.net	1
+android64	lib/arm64-v8a/libapp.so	6.2 outbrain.com	1
+android64	lib/arm64-v8a/libapp.so	6.2 rubiconproject.com	1
+android64	lib/arm64-v8a/libapp.so	6.2 scorecardresearch.com	1
+android64	lib/arm64-v8a/libapp.so	6.2 geoip:ir	1
+android64	lib/arm64-v8a/libapp.so	6.2 geosite:ir	1
+android64	lib/arm64-v8a/libapp.so	6.2 com.idamob.tinkoff.	1
+android64	lib/arm64-v8a/libapp.so	6.2 com.wildberries.	0
+android64	lib/arm64-v8a/libapp.so	6.2 com.deliveryclub	1
+android64	lib/arm64-v8a/libapp.so	6.2 QuickConnectActivity	0
+android64	lib/arm64-v8a/libapp.so	6.2 asking_consent	0
+android64	lib/arm64-v8a/libapp.so	6.2 native.log	0
+android64	lib/arm64-v8a/libapp.so	6.2 /proc/self/fd	0
+android64	lib/arm64-v8a/libapp.so	6.2 172.19.0.1	0
+android64	lib/arm64-v8a/libapp.so	6.2 172.19.0.2	0
+android64	lib/arm64-v8a/libapp.so	6.2 CRASH_NATIVE	1
+android64	lib/arm64-v8a/libapp.so	6.2 DEPENDENCY_DIED	0
+android64	lib/arm64-v8a/libapp.so	6.2 EXCESSIVE_RESOURCE_USAGE	0
+android64	lib/arm64-v8a/libapp.so	6.2 EXIT_SELF	0
+android64	lib/arm64-v8a/libapp.so	6.2 INITIALIZATION_FAILURE	1
+android64	lib/arm64-v8a/libapp.so	6.2 LOW_MEMORY	0
+android64	lib/arm64-v8a/libapp.so	6.2 PERMISSION_CHANGE	0
+android64	lib/arm64-v8a/libapp.so	6.2 SIGNALED	0
+android64	lib/arm64-v8a/libapp.so	6.2 appDetails	1
+android64	lib/arm64-v8a/libapp.so	text Отправить журнал файлом	1
+android64	lib/arm64-v8a/libapp.so	text Не удалось скачать обновление	0
+android64	lib/arm64-v8a/libapp.so	text onClick: service never got the start (live=	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZIP assembled update has the wrong length	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZIP local header at	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZIP server ignored the range	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZIP overran	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZIP ended after	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZIP installed APK ended early	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZIP broken zip central directory	0
+android64	lib/arm64-v8a/libapp.so	2.2 ZIP zip64 entries are not supported	0
+android64	lib/arm64-v8a/libapp.so	2.2 log Protokoll als Datei senden	0
+android64	lib/arm64-v8a/libapp.so	2.2 log ارسال گزارش به‌صورت فایل	0
+android64	lib/arm64-v8a/libapp.so	6.2 distinct ARB candidates	685
+android64	lib/arm64-v8a/libapp.so	6.2 distinct ARB strings	86
+android64	lib/arm64-v8a/libapp.so	6.2 strings >=40 chars	2
+android64	lib/arm64-v8a/libapp.so	6.2 long phrase	Красить значки серверов без флага в цвет темы
+android64	lib/arm64-v8a/libapp.so	6.2 long phrase	Показывать время подключения в уведомлении
+android64	classes.dex	sha256	0d6007b94b1a61e1db2a5133570ce19f7e090a5dc30f695458b2cfce9d578d69
+android64	classes.dex	2.1 package:will/	0
+android64	classes.dex	2.2 ZipPieceDownload	0
+android64	classes.dex	2.2 ZipLayout	0
+android64	classes.dex	2.2 ZipEnd	0
+android64	classes.dex	2.2 getInstalledApk	0
+android64	classes.dex	2.2 UpdateDownloadService	0
+android64	classes.dex	2.2 nativeAvoidEfficiencyCores	0
+android64	classes.dex	2.2 avoidEfficiencyCores	0
+android64	classes.dex	2.2 cpuinfo_max_freq	0
+android64	classes.dex	2.2 sched_setaffinity	0
+android64	classes.dex	2.2 qs_direct_start_blocked_on_v2	0
+android64	classes.dex	2.2 startAcceptedAt	0
+android64	classes.dex	2.2 appLogShareFile	0
+android64	classes.dex	2.2 startUpdateDownload	0
+android64	classes.dex	2.2 updateDownloadProgress	0
+android64	classes.dex	2.2 stopUpdateDownload	0
+android64	classes.dex	2.2 cancelUpdateNotice	0
+android64	classes.dex	2.2 showUpdateNotice	0
+android64	classes.dex	2.3 LegacyNames	0
+android64	classes.dex	2.3 keqdis_	0
+android64	classes.dex	2.3 keqtun0	0
+android64	classes.dex	2.3 keqrnel.exe	0
+android64	classes.dex	2.3 wireproxy.exe	0
+android64	classes.dex	2.3 ApplySystemProxy	0
+android64	classes.dex	2.3 WriteConnectionSettingsBlob	0
+android64	classes.dex	2.3 libxray.so	0
+android64	classes.dex	2.3 libmihomo.so	0
+android64	classes.dex	6.2 lavender_milk	0
+android64	classes.dex	6.2 pumpkin_night	0
+android64	classes.dex	6.2 sakura_sky	0
+android64	classes.dex	6.2 mldsa65Verify	0
+android64	classes.dex	6.2 finalmask	0
+android64	classes.dex	6.2 dialerProxy	0
+android64	classes.dex	6.2 hysteriaSettings	0
+android64	classes.dex	6.2 xtls-rprx-vision	0
+android64	classes.dex	6.2 UseIP	0
+android64	classes.dex	6.2 tun-other-vpn	0
+android64	classes.dex	6.2 outside-vpn	1
+android64	classes.dex	6.2 chain-	0
+android64	classes.dex	6.2 adsrvr.org	0
+android64	classes.dex	6.2 criteo.com	0
+android64	classes.dex	6.2 criteo.net	0
+android64	classes.dex	6.2 outbrain.com	0
+android64	classes.dex	6.2 rubiconproject.com	0
+android64	classes.dex	6.2 scorecardresearch.com	0
+android64	classes.dex	6.2 geoip:ir	0
+android64	classes.dex	6.2 geosite:ir	0
+android64	classes.dex	6.2 com.idamob.tinkoff.	0
+android64	classes.dex	6.2 com.wildberries.	0
+android64	classes.dex	6.2 com.deliveryclub	0
+android64	classes.dex	6.2 QuickConnectActivity	1
+android64	classes.dex	6.2 asking_consent	0
+android64	classes.dex	6.2 native.log	1
+android64	classes.dex	6.2 /proc/self/fd	1
+android64	classes.dex	6.2 172.19.0.1	1
+android64	classes.dex	6.2 172.19.0.2	1
+android64	classes.dex	6.2 CRASH_NATIVE	1
+android64	classes.dex	6.2 DEPENDENCY_DIED	1
+android64	classes.dex	6.2 EXCESSIVE_RESOURCE_USAGE	1
+android64	classes.dex	6.2 EXIT_SELF	1
+android64	classes.dex	6.2 INITIALIZATION_FAILURE	1
+android64	classes.dex	6.2 LOW_MEMORY	1
+android64	classes.dex	6.2 PERMISSION_CHANGE	1
+android64	classes.dex	6.2 SIGNALED	1
+android64	classes.dex	6.2 appDetails	1
+android64	classes.dex	text Отправить журнал файлом	0
+android64	classes.dex	text Не удалось скачать обновление	0
+android64	classes.dex	text onClick: service never got the start (live=	0
+android64	classes.dex	will tile direct_start_blocked_on	1
+android64	classes.dex	will tile service never got the start after tile tap	1
+android64	classes.dex	6.2 activity com.miui.permcenter.autostart.AutoStartManagementActivity	1
+android64	classes.dex	6.2 activity com.coloros.safecenter.permission.startup.StartupAppListActivity	1
+android64	classes.dex	6.2 activity com.coloros.safecenter.startupapp.StartupAppListActivity	1
+android64	classes.dex	6.2 activity com.oppo.safe.permission.startup.StartupAppListActivity	0
+android64	classes.dex	6.2 activity com.oneplus.security.chainlaunch.view.ChainLaunchAppListActivity	1
+android64	classes.dex	6.2 activity com.iqoo.secure.ui.phoneoptimize.AddWhiteListActivity	1
+android64	classes.dex	6.2 activity com.vivo.permissionmanager.activity.BgStartUpManagerActivity	1
+android64	classes.dex	6.2 activity com.iqoo.secure.ui.phoneoptimize.BgStartUpManager	0
+android64	classes.dex	6.2 activity com.huawei.systemmanager.startupmgr.ui.StartupNormalAppListActivity	1
+android64	classes.dex	6.2 activity com.huawei.systemmanager.optimize.process.ProtectActivity	1
+android64	classes.dex	6.2 activity com.asus.mobilemanager.autostart.AutoStartActivity	0
+android64	lib/arm64-v8a/libshoes.so	sha256	55c90f936e726e6632c2b094e25ecb7c0f30a649ce986a3961d7dfc179e896e5
+android64	lib/arm64-v8a/libshoes.so	2.1 package:will/	0
+android64	lib/arm64-v8a/libshoes.so	2.2 ZipPieceDownload	0
+android64	lib/arm64-v8a/libshoes.so	2.2 ZipLayout	0
+android64	lib/arm64-v8a/libshoes.so	2.2 ZipEnd	0
+android64	lib/arm64-v8a/libshoes.so	2.2 getInstalledApk	0
+android64	lib/arm64-v8a/libshoes.so	2.2 UpdateDownloadService	0
+android64	lib/arm64-v8a/libshoes.so	2.2 nativeAvoidEfficiencyCores	0
+android64	lib/arm64-v8a/libshoes.so	2.2 avoidEfficiencyCores	0
+android64	lib/arm64-v8a/libshoes.so	2.2 cpuinfo_max_freq	0
+android64	lib/arm64-v8a/libshoes.so	2.2 sched_setaffinity	0
+android64	lib/arm64-v8a/libshoes.so	2.2 qs_direct_start_blocked_on_v2	0
+android64	lib/arm64-v8a/libshoes.so	2.2 startAcceptedAt	0
+android64	lib/arm64-v8a/libshoes.so	2.2 appLogShareFile	0
+android64	lib/arm64-v8a/libshoes.so	2.2 startUpdateDownload	0
+android64	lib/arm64-v8a/libshoes.so	2.2 updateDownloadProgress	0
+android64	lib/arm64-v8a/libshoes.so	2.2 stopUpdateDownload	0
+android64	lib/arm64-v8a/libshoes.so	2.2 cancelUpdateNotice	0
+android64	lib/arm64-v8a/libshoes.so	2.2 showUpdateNotice	0
+android64	lib/arm64-v8a/libshoes.so	2.3 LegacyNames	0
+android64	lib/arm64-v8a/libshoes.so	2.3 keqdis_	0
+android64	lib/arm64-v8a/libshoes.so	2.3 keqtun0	0
+android64	lib/arm64-v8a/libshoes.so	2.3 keqrnel.exe	0
+android64	lib/arm64-v8a/libshoes.so	2.3 wireproxy.exe	0
+android64	lib/arm64-v8a/libshoes.so	2.3 ApplySystemProxy	0
+android64	lib/arm64-v8a/libshoes.so	2.3 WriteConnectionSettingsBlob	0
+android64	lib/arm64-v8a/libshoes.so	2.3 libxray.so	0
+android64	lib/arm64-v8a/libshoes.so	2.3 libmihomo.so	0
+android64	lib/arm64-v8a/libshoes.so	6.2 lavender_milk	0
+android64	lib/arm64-v8a/libshoes.so	6.2 pumpkin_night	0
+android64	lib/arm64-v8a/libshoes.so	6.2 sakura_sky	0
+android64	lib/arm64-v8a/libshoes.so	6.2 mldsa65Verify	0
+android64	lib/arm64-v8a/libshoes.so	6.2 finalmask	0
+android64	lib/arm64-v8a/libshoes.so	6.2 dialerProxy	0
+android64	lib/arm64-v8a/libshoes.so	6.2 hysteriaSettings	0
+android64	lib/arm64-v8a/libshoes.so	6.2 xtls-rprx-vision	1
+android64	lib/arm64-v8a/libshoes.so	6.2 UseIP	0
+android64	lib/arm64-v8a/libshoes.so	6.2 tun-other-vpn	0
+android64	lib/arm64-v8a/libshoes.so	6.2 outside-vpn	0
+android64	lib/arm64-v8a/libshoes.so	6.2 chain-	1
+android64	lib/arm64-v8a/libshoes.so	6.2 adsrvr.org	0
+android64	lib/arm64-v8a/libshoes.so	6.2 criteo.com	0
+android64	lib/arm64-v8a/libshoes.so	6.2 criteo.net	0
+android64	lib/arm64-v8a/libshoes.so	6.2 outbrain.com	0
+android64	lib/arm64-v8a/libshoes.so	6.2 rubiconproject.com	0
+android64	lib/arm64-v8a/libshoes.so	6.2 scorecardresearch.com	0
+android64	lib/arm64-v8a/libshoes.so	6.2 geoip:ir	0
+android64	lib/arm64-v8a/libshoes.so	6.2 geosite:ir	0
+android64	lib/arm64-v8a/libshoes.so	6.2 com.idamob.tinkoff.	0
+android64	lib/arm64-v8a/libshoes.so	6.2 com.wildberries.	0
+android64	lib/arm64-v8a/libshoes.so	6.2 com.deliveryclub	0
+android64	lib/arm64-v8a/libshoes.so	6.2 QuickConnectActivity	0
+android64	lib/arm64-v8a/libshoes.so	6.2 asking_consent	0
+android64	lib/arm64-v8a/libshoes.so	6.2 native.log	0
+android64	lib/arm64-v8a/libshoes.so	6.2 /proc/self/fd	0
+android64	lib/arm64-v8a/libshoes.so	6.2 172.19.0.1	0
+android64	lib/arm64-v8a/libshoes.so	6.2 172.19.0.2	0
+android64	lib/arm64-v8a/libshoes.so	6.2 CRASH_NATIVE	0
+android64	lib/arm64-v8a/libshoes.so	6.2 DEPENDENCY_DIED	0
+android64	lib/arm64-v8a/libshoes.so	6.2 EXCESSIVE_RESOURCE_USAGE	0
+android64	lib/arm64-v8a/libshoes.so	6.2 EXIT_SELF	0
+android64	lib/arm64-v8a/libshoes.so	6.2 INITIALIZATION_FAILURE	0
+android64	lib/arm64-v8a/libshoes.so	6.2 LOW_MEMORY	0
+android64	lib/arm64-v8a/libshoes.so	6.2 PERMISSION_CHANGE	0
+android64	lib/arm64-v8a/libshoes.so	6.2 SIGNALED	0
+android64	lib/arm64-v8a/libshoes.so	6.2 appDetails	0
+android64	lib/arm64-v8a/libshoes.so	text Отправить журнал файлом	0
+android64	lib/arm64-v8a/libshoes.so	text Не удалось скачать обновление	0
+android64	lib/arm64-v8a/libshoes.so	text onClick: service never got the start (live=	0
+android64	assets/flutter_assets/NOTICES.Z	sha256	86edbfef93a06f11b670b8acfc21b5f314608a6365f37a8d101c86bb84cb6508
+android64	assets/flutter_assets/NOTICES.Z	2.4 GNU GENERAL PUBLIC LICENSE	0
+android64	assets/flutter_assets/NOTICES.Z	2.4 GNU AFFERO GENERAL PUBLIC LICENSE	0
+android64	assets/flutter_assets/assets/licenses/will-core.txt	sha256	78e63b5b296cfcff169935740c3f8663abdd6b7785d5fefc7af991e548bdb0c3
+android64	assets/flutter_assets/assets/licenses/will-core.txt	3 shoes 0.3.6	1
+android64	assets/flutter_assets/assets/licenses/will-core.txt	3 Alex Lau	1
+android64	assets/flutter_assets/assets/licenses/will-core.txt	3 gotatun 0.10.2	1
+android64	assets/flutter_assets/assets/licenses/will-core.txt	3 MPL-2.0	1
+android64	assets/flutter_assets/assets/licenses/will-core.txt	3 https://crates.io/crates/gotatun	1
+android64	assets/flutter_assets/assets/licenses/will-core.txt	3 shoes MIT (1073 bytes, LF)	1
+android64	assets/flutter_assets/assets/licenses/routing.txt	sha256	96f6db762459e339db41eebfd591261c33b913ba40592ebc19f2433b3a9248b4
+android64	assets/flutter_assets/assets/licenses/routing.txt	2.3 keqdroid	1
+android64	assets/flutter_assets/assets/fonts/Comfortaa-Variable.ttf	sha256	0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3
+android64	assets/flutter_assets/assets/fonts/Montserrat-Variable.ttf	sha256	0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7
+android64	assets/flutter_assets/assets/fonts/Rubik-Variable.ttf	sha256	1b3a7437ba2af80e465e773ed60c5036d1ba6ace492d89046dbcf18fb31e4e88
+android64	assets/geoip.dat	sha256	20eccfaf71cff88eb39b8459435880f306992a781c688328755edd977474c816
+android64	assets/geoip.dat	2.3 keqdroid 8aace267	0
+android64	assets/geosite.dat	sha256	bc76491d216083b5c7f629444f9af5590a63b312883fab5a5a936abe3e0f9b1e
+android64	assets/geosite.dat	2.3 keqdroid 8aace267	0
+android64	assets/flutter_assets/shaders/ink_sparkle.frag	2.3 shader	present
+android64	assets/flutter_assets/shaders/stretch_effect.frag	2.3 shader	present
+android64	package	2.3 geoip-lite.dat	0
+android64	assets/flutter_assets/assets/licenses/routing-sources.zip	sha256	caab3b8749a0a74a1dfcc4cad42ff29238a7a23c40e0142fb92afac57615146a
+android64	routing-sources.zip/COPYING	sha256	3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+android64	routing-sources.zip/README.txt	sha256	96f6db762459e339db41eebfd591261c33b913ba40592ebc19f2433b3a9248b4
+android64	routing-sources.zip/Re-filter-lists.license	sha256	de33de3ad1990c02d46d9320074e89a74facfe8c9592948c263f2484254d8a07
+android64	routing-sources.zip/build.py	sha256	4263762510f30dcf5792d9dbb887d3386dedcd95c3841a645269638121d16be0
+android64	routing-sources.zip/domain-list-community.license	sha256	b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2
+android64	routing-sources.zip/geoip.txt	sha256	b07891b8d27540827014b8974cf7593e67f7e038ef150b6e053c1976f6706f37
+android64	routing-sources.zip/geosite.txt	sha256	d6636aab742165dd0c6ba3574e2a7983ce173d16512adf4aeccc860cd2f545ae
+android32	AndroidManifest.xml	name	space.willvpn.client
+android32	AndroidManifest.xml	versionName	1.3.19
+android32	AndroidManifest.xml	versionCode	1341
+android32	lib/armeabi-v7a/libapp.so	sha256	d93c065034fa94af36b30d54fd59cd364266ec52d9f02bfe5da739831b915ae1
+android32	lib/armeabi-v7a/libapp.so	2.1 package:will/	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZipPieceDownload	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZipLayout	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZipEnd	0
+android32	lib/armeabi-v7a/libapp.so	2.2 getInstalledApk	0
+android32	lib/armeabi-v7a/libapp.so	2.2 UpdateDownloadService	0
+android32	lib/armeabi-v7a/libapp.so	2.2 nativeAvoidEfficiencyCores	0
+android32	lib/armeabi-v7a/libapp.so	2.2 avoidEfficiencyCores	0
+android32	lib/armeabi-v7a/libapp.so	2.2 cpuinfo_max_freq	0
+android32	lib/armeabi-v7a/libapp.so	2.2 sched_setaffinity	0
+android32	lib/armeabi-v7a/libapp.so	2.2 qs_direct_start_blocked_on_v2	0
+android32	lib/armeabi-v7a/libapp.so	2.2 startAcceptedAt	0
+android32	lib/armeabi-v7a/libapp.so	2.2 appLogShareFile	0
+android32	lib/armeabi-v7a/libapp.so	2.2 startUpdateDownload	0
+android32	lib/armeabi-v7a/libapp.so	2.2 updateDownloadProgress	0
+android32	lib/armeabi-v7a/libapp.so	2.2 stopUpdateDownload	0
+android32	lib/armeabi-v7a/libapp.so	2.2 cancelUpdateNotice	0
+android32	lib/armeabi-v7a/libapp.so	2.2 showUpdateNotice	0
+android32	lib/armeabi-v7a/libapp.so	2.3 LegacyNames	0
+android32	lib/armeabi-v7a/libapp.so	2.3 keqdis_	0
+android32	lib/armeabi-v7a/libapp.so	2.3 keqtun0	0
+android32	lib/armeabi-v7a/libapp.so	2.3 keqrnel.exe	0
+android32	lib/armeabi-v7a/libapp.so	2.3 wireproxy.exe	0
+android32	lib/armeabi-v7a/libapp.so	2.3 ApplySystemProxy	0
+android32	lib/armeabi-v7a/libapp.so	2.3 WriteConnectionSettingsBlob	0
+android32	lib/armeabi-v7a/libapp.so	2.3 libxray.so	0
+android32	lib/armeabi-v7a/libapp.so	2.3 libmihomo.so	0
+android32	lib/armeabi-v7a/libapp.so	6.2 lavender_milk	1
+android32	lib/armeabi-v7a/libapp.so	6.2 pumpkin_night	1
+android32	lib/armeabi-v7a/libapp.so	6.2 sakura_sky	1
+android32	lib/armeabi-v7a/libapp.so	6.2 mldsa65Verify	1
+android32	lib/armeabi-v7a/libapp.so	6.2 finalmask	1
+android32	lib/armeabi-v7a/libapp.so	6.2 dialerProxy	1
+android32	lib/armeabi-v7a/libapp.so	6.2 hysteriaSettings	1
+android32	lib/armeabi-v7a/libapp.so	6.2 xtls-rprx-vision	1
+android32	lib/armeabi-v7a/libapp.so	6.2 UseIP	1
+android32	lib/armeabi-v7a/libapp.so	6.2 tun-other-vpn	1
+android32	lib/armeabi-v7a/libapp.so	6.2 outside-vpn	1
+android32	lib/armeabi-v7a/libapp.so	6.2 chain-	1
+android32	lib/armeabi-v7a/libapp.so	6.2 adsrvr.org	1
+android32	lib/armeabi-v7a/libapp.so	6.2 criteo.com	1
+android32	lib/armeabi-v7a/libapp.so	6.2 criteo.net	1
+android32	lib/armeabi-v7a/libapp.so	6.2 outbrain.com	1
+android32	lib/armeabi-v7a/libapp.so	6.2 rubiconproject.com	1
+android32	lib/armeabi-v7a/libapp.so	6.2 scorecardresearch.com	1
+android32	lib/armeabi-v7a/libapp.so	6.2 geoip:ir	1
+android32	lib/armeabi-v7a/libapp.so	6.2 geosite:ir	1
+android32	lib/armeabi-v7a/libapp.so	6.2 com.idamob.tinkoff.	1
+android32	lib/armeabi-v7a/libapp.so	6.2 com.wildberries.	0
+android32	lib/armeabi-v7a/libapp.so	6.2 com.deliveryclub	1
+android32	lib/armeabi-v7a/libapp.so	6.2 QuickConnectActivity	0
+android32	lib/armeabi-v7a/libapp.so	6.2 asking_consent	0
+android32	lib/armeabi-v7a/libapp.so	6.2 native.log	0
+android32	lib/armeabi-v7a/libapp.so	6.2 /proc/self/fd	0
+android32	lib/armeabi-v7a/libapp.so	6.2 172.19.0.1	0
+android32	lib/armeabi-v7a/libapp.so	6.2 172.19.0.2	0
+android32	lib/armeabi-v7a/libapp.so	6.2 CRASH_NATIVE	1
+android32	lib/armeabi-v7a/libapp.so	6.2 DEPENDENCY_DIED	0
+android32	lib/armeabi-v7a/libapp.so	6.2 EXCESSIVE_RESOURCE_USAGE	0
+android32	lib/armeabi-v7a/libapp.so	6.2 EXIT_SELF	0
+android32	lib/armeabi-v7a/libapp.so	6.2 INITIALIZATION_FAILURE	1
+android32	lib/armeabi-v7a/libapp.so	6.2 LOW_MEMORY	0
+android32	lib/armeabi-v7a/libapp.so	6.2 PERMISSION_CHANGE	0
+android32	lib/armeabi-v7a/libapp.so	6.2 SIGNALED	0
+android32	lib/armeabi-v7a/libapp.so	6.2 appDetails	1
+android32	lib/armeabi-v7a/libapp.so	text Отправить журнал файлом	1
+android32	lib/armeabi-v7a/libapp.so	text Не удалось скачать обновление	0
+android32	lib/armeabi-v7a/libapp.so	text onClick: service never got the start (live=	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZIP assembled update has the wrong length	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZIP local header at	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZIP server ignored the range	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZIP overran	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZIP ended after	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZIP installed APK ended early	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZIP broken zip central directory	0
+android32	lib/armeabi-v7a/libapp.so	2.2 ZIP zip64 entries are not supported	0
+android32	lib/armeabi-v7a/libapp.so	2.2 log Protokoll als Datei senden	0
+android32	lib/armeabi-v7a/libapp.so	2.2 log ارسال گزارش به‌صورت فایل	0
+android32	lib/armeabi-v7a/libapp.so	6.2 distinct ARB candidates	685
+android32	lib/armeabi-v7a/libapp.so	6.2 distinct ARB strings	86
+android32	lib/armeabi-v7a/libapp.so	6.2 strings >=40 chars	2
+android32	lib/armeabi-v7a/libapp.so	6.2 long phrase	Красить значки серверов без флага в цвет темы
+android32	lib/armeabi-v7a/libapp.so	6.2 long phrase	Показывать время подключения в уведомлении
+android32	classes.dex	sha256	0d6007b94b1a61e1db2a5133570ce19f7e090a5dc30f695458b2cfce9d578d69
+android32	classes.dex	2.1 package:will/	0
+android32	classes.dex	2.2 ZipPieceDownload	0
+android32	classes.dex	2.2 ZipLayout	0
+android32	classes.dex	2.2 ZipEnd	0
+android32	classes.dex	2.2 getInstalledApk	0
+android32	classes.dex	2.2 UpdateDownloadService	0
+android32	classes.dex	2.2 nativeAvoidEfficiencyCores	0
+android32	classes.dex	2.2 avoidEfficiencyCores	0
+android32	classes.dex	2.2 cpuinfo_max_freq	0
+android32	classes.dex	2.2 sched_setaffinity	0
+android32	classes.dex	2.2 qs_direct_start_blocked_on_v2	0
+android32	classes.dex	2.2 startAcceptedAt	0
+android32	classes.dex	2.2 appLogShareFile	0
+android32	classes.dex	2.2 startUpdateDownload	0
+android32	classes.dex	2.2 updateDownloadProgress	0
+android32	classes.dex	2.2 stopUpdateDownload	0
+android32	classes.dex	2.2 cancelUpdateNotice	0
+android32	classes.dex	2.2 showUpdateNotice	0
+android32	classes.dex	2.3 LegacyNames	0
+android32	classes.dex	2.3 keqdis_	0
+android32	classes.dex	2.3 keqtun0	0
+android32	classes.dex	2.3 keqrnel.exe	0
+android32	classes.dex	2.3 wireproxy.exe	0
+android32	classes.dex	2.3 ApplySystemProxy	0
+android32	classes.dex	2.3 WriteConnectionSettingsBlob	0
+android32	classes.dex	2.3 libxray.so	0
+android32	classes.dex	2.3 libmihomo.so	0
+android32	classes.dex	6.2 lavender_milk	0
+android32	classes.dex	6.2 pumpkin_night	0
+android32	classes.dex	6.2 sakura_sky	0
+android32	classes.dex	6.2 mldsa65Verify	0
+android32	classes.dex	6.2 finalmask	0
+android32	classes.dex	6.2 dialerProxy	0
+android32	classes.dex	6.2 hysteriaSettings	0
+android32	classes.dex	6.2 xtls-rprx-vision	0
+android32	classes.dex	6.2 UseIP	0
+android32	classes.dex	6.2 tun-other-vpn	0
+android32	classes.dex	6.2 outside-vpn	1
+android32	classes.dex	6.2 chain-	0
+android32	classes.dex	6.2 adsrvr.org	0
+android32	classes.dex	6.2 criteo.com	0
+android32	classes.dex	6.2 criteo.net	0
+android32	classes.dex	6.2 outbrain.com	0
+android32	classes.dex	6.2 rubiconproject.com	0
+android32	classes.dex	6.2 scorecardresearch.com	0
+android32	classes.dex	6.2 geoip:ir	0
+android32	classes.dex	6.2 geosite:ir	0
+android32	classes.dex	6.2 com.idamob.tinkoff.	0
+android32	classes.dex	6.2 com.wildberries.	0
+android32	classes.dex	6.2 com.deliveryclub	0
+android32	classes.dex	6.2 QuickConnectActivity	1
+android32	classes.dex	6.2 asking_consent	0
+android32	classes.dex	6.2 native.log	1
+android32	classes.dex	6.2 /proc/self/fd	1
+android32	classes.dex	6.2 172.19.0.1	1
+android32	classes.dex	6.2 172.19.0.2	1
+android32	classes.dex	6.2 CRASH_NATIVE	1
+android32	classes.dex	6.2 DEPENDENCY_DIED	1
+android32	classes.dex	6.2 EXCESSIVE_RESOURCE_USAGE	1
+android32	classes.dex	6.2 EXIT_SELF	1
+android32	classes.dex	6.2 INITIALIZATION_FAILURE	1
+android32	classes.dex	6.2 LOW_MEMORY	1
+android32	classes.dex	6.2 PERMISSION_CHANGE	1
+android32	classes.dex	6.2 SIGNALED	1
+android32	classes.dex	6.2 appDetails	1
+android32	classes.dex	text Отправить журнал файлом	0
+android32	classes.dex	text Не удалось скачать обновление	0
+android32	classes.dex	text onClick: service never got the start (live=	0
+android32	classes.dex	will tile direct_start_blocked_on	1
+android32	classes.dex	will tile service never got the start after tile tap	1
+android32	classes.dex	6.2 activity com.miui.permcenter.autostart.AutoStartManagementActivity	1
+android32	classes.dex	6.2 activity com.coloros.safecenter.permission.startup.StartupAppListActivity	1
+android32	classes.dex	6.2 activity com.coloros.safecenter.startupapp.StartupAppListActivity	1
+android32	classes.dex	6.2 activity com.oppo.safe.permission.startup.StartupAppListActivity	0
+android32	classes.dex	6.2 activity com.oneplus.security.chainlaunch.view.ChainLaunchAppListActivity	1
+android32	classes.dex	6.2 activity com.iqoo.secure.ui.phoneoptimize.AddWhiteListActivity	1
+android32	classes.dex	6.2 activity com.vivo.permissionmanager.activity.BgStartUpManagerActivity	1
+android32	classes.dex	6.2 activity com.iqoo.secure.ui.phoneoptimize.BgStartUpManager	0
+android32	classes.dex	6.2 activity com.huawei.systemmanager.startupmgr.ui.StartupNormalAppListActivity	1
+android32	classes.dex	6.2 activity com.huawei.systemmanager.optimize.process.ProtectActivity	1
+android32	classes.dex	6.2 activity com.asus.mobilemanager.autostart.AutoStartActivity	0
+android32	lib/armeabi-v7a/libshoes.so	sha256	77a59d7f0607de9be2e8fe5a13876b963938f7daaf4e9ba45253f7f3a5800d69
+android32	lib/armeabi-v7a/libshoes.so	2.1 package:will/	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 ZipPieceDownload	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 ZipLayout	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 ZipEnd	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 getInstalledApk	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 UpdateDownloadService	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 nativeAvoidEfficiencyCores	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 avoidEfficiencyCores	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 cpuinfo_max_freq	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 sched_setaffinity	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 qs_direct_start_blocked_on_v2	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 startAcceptedAt	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 appLogShareFile	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 startUpdateDownload	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 updateDownloadProgress	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 stopUpdateDownload	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 cancelUpdateNotice	0
+android32	lib/armeabi-v7a/libshoes.so	2.2 showUpdateNotice	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 LegacyNames	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 keqdis_	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 keqtun0	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 keqrnel.exe	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 wireproxy.exe	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 ApplySystemProxy	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 WriteConnectionSettingsBlob	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 libxray.so	0
+android32	lib/armeabi-v7a/libshoes.so	2.3 libmihomo.so	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 lavender_milk	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 pumpkin_night	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 sakura_sky	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 mldsa65Verify	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 finalmask	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 dialerProxy	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 hysteriaSettings	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 xtls-rprx-vision	1
+android32	lib/armeabi-v7a/libshoes.so	6.2 UseIP	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 tun-other-vpn	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 outside-vpn	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 chain-	1
+android32	lib/armeabi-v7a/libshoes.so	6.2 adsrvr.org	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 criteo.com	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 criteo.net	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 outbrain.com	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 rubiconproject.com	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 scorecardresearch.com	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 geoip:ir	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 geosite:ir	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 com.idamob.tinkoff.	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 com.wildberries.	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 com.deliveryclub	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 QuickConnectActivity	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 asking_consent	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 native.log	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 /proc/self/fd	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 172.19.0.1	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 172.19.0.2	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 CRASH_NATIVE	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 DEPENDENCY_DIED	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 EXCESSIVE_RESOURCE_USAGE	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 EXIT_SELF	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 INITIALIZATION_FAILURE	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 LOW_MEMORY	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 PERMISSION_CHANGE	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 SIGNALED	0
+android32	lib/armeabi-v7a/libshoes.so	6.2 appDetails	0
+android32	lib/armeabi-v7a/libshoes.so	text Отправить журнал файлом	0
+android32	lib/armeabi-v7a/libshoes.so	text Не удалось скачать обновление	0
+android32	lib/armeabi-v7a/libshoes.so	text onClick: service never got the start (live=	0
+android32	assets/flutter_assets/NOTICES.Z	sha256	86edbfef93a06f11b670b8acfc21b5f314608a6365f37a8d101c86bb84cb6508
+android32	assets/flutter_assets/NOTICES.Z	2.4 GNU GENERAL PUBLIC LICENSE	0
+android32	assets/flutter_assets/NOTICES.Z	2.4 GNU AFFERO GENERAL PUBLIC LICENSE	0
+android32	assets/flutter_assets/assets/licenses/will-core.txt	sha256	78e63b5b296cfcff169935740c3f8663abdd6b7785d5fefc7af991e548bdb0c3
+android32	assets/flutter_assets/assets/licenses/will-core.txt	3 shoes 0.3.6	1
+android32	assets/flutter_assets/assets/licenses/will-core.txt	3 Alex Lau	1
+android32	assets/flutter_assets/assets/licenses/will-core.txt	3 gotatun 0.10.2	1
+android32	assets/flutter_assets/assets/licenses/will-core.txt	3 MPL-2.0	1
+android32	assets/flutter_assets/assets/licenses/will-core.txt	3 https://crates.io/crates/gotatun	1
+android32	assets/flutter_assets/assets/licenses/will-core.txt	3 shoes MIT (1073 bytes, LF)	1
+android32	assets/flutter_assets/assets/licenses/routing.txt	sha256	96f6db762459e339db41eebfd591261c33b913ba40592ebc19f2433b3a9248b4
+android32	assets/flutter_assets/assets/licenses/routing.txt	2.3 keqdroid	1
+android32	assets/flutter_assets/assets/fonts/Comfortaa-Variable.ttf	sha256	0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3
+android32	assets/flutter_assets/assets/fonts/Montserrat-Variable.ttf	sha256	0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7
+android32	assets/flutter_assets/assets/fonts/Rubik-Variable.ttf	sha256	1b3a7437ba2af80e465e773ed60c5036d1ba6ace492d89046dbcf18fb31e4e88
+android32	assets/geoip.dat	sha256	20eccfaf71cff88eb39b8459435880f306992a781c688328755edd977474c816
+android32	assets/geoip.dat	2.3 keqdroid 8aace267	0
+android32	assets/geosite.dat	sha256	bc76491d216083b5c7f629444f9af5590a63b312883fab5a5a936abe3e0f9b1e
+android32	assets/geosite.dat	2.3 keqdroid 8aace267	0
+android32	assets/flutter_assets/shaders/ink_sparkle.frag	2.3 shader	present
+android32	assets/flutter_assets/shaders/stretch_effect.frag	2.3 shader	present
+android32	package	2.3 geoip-lite.dat	0
+android32	assets/flutter_assets/assets/licenses/routing-sources.zip	sha256	caab3b8749a0a74a1dfcc4cad42ff29238a7a23c40e0142fb92afac57615146a
+android32	routing-sources.zip/COPYING	sha256	3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+android32	routing-sources.zip/README.txt	sha256	96f6db762459e339db41eebfd591261c33b913ba40592ebc19f2433b3a9248b4
+android32	routing-sources.zip/Re-filter-lists.license	sha256	de33de3ad1990c02d46d9320074e89a74facfe8c9592948c263f2484254d8a07
+android32	routing-sources.zip/build.py	sha256	4263762510f30dcf5792d9dbb887d3386dedcd95c3841a645269638121d16be0
+android32	routing-sources.zip/domain-list-community.license	sha256	b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2
+android32	routing-sources.zip/geoip.txt	sha256	b07891b8d27540827014b8974cf7593e67f7e038ef150b6e053c1976f6706f37
+android32	routing-sources.zip/geosite.txt	sha256	d6636aab742165dd0c6ba3574e2a7983ce173d16512adf4aeccc860cd2f545ae
+windows	data/app.so	sha256	55c278355fda42f5aa6d0422a191cad33c161a8ddd06229af902fe78e5320628
+windows	data/app.so	2.1 package:will/	0
+windows	data/app.so	2.2 ZipPieceDownload	0
+windows	data/app.so	2.2 ZipLayout	0
+windows	data/app.so	2.2 ZipEnd	0
+windows	data/app.so	2.2 getInstalledApk	0
+windows	data/app.so	2.2 UpdateDownloadService	0
+windows	data/app.so	2.2 nativeAvoidEfficiencyCores	0
+windows	data/app.so	2.2 avoidEfficiencyCores	0
+windows	data/app.so	2.2 cpuinfo_max_freq	0
+windows	data/app.so	2.2 sched_setaffinity	0
+windows	data/app.so	2.2 qs_direct_start_blocked_on_v2	0
+windows	data/app.so	2.2 startAcceptedAt	0
+windows	data/app.so	2.2 appLogShareFile	0
+windows	data/app.so	2.2 startUpdateDownload	0
+windows	data/app.so	2.2 updateDownloadProgress	0
+windows	data/app.so	2.2 stopUpdateDownload	0
+windows	data/app.so	2.2 cancelUpdateNotice	0
+windows	data/app.so	2.2 showUpdateNotice	0
+windows	data/app.so	2.3 LegacyNames	0
+windows	data/app.so	2.3 keqdis_	0
+windows	data/app.so	2.3 keqtun0	0
+windows	data/app.so	2.3 keqrnel.exe	0
+windows	data/app.so	2.3 wireproxy.exe	0
+windows	data/app.so	2.3 ApplySystemProxy	0
+windows	data/app.so	2.3 WriteConnectionSettingsBlob	0
+windows	data/app.so	2.3 libxray.so	0
+windows	data/app.so	2.3 libmihomo.so	0
+windows	data/app.so	6.2 lavender_milk	1
+windows	data/app.so	6.2 pumpkin_night	1
+windows	data/app.so	6.2 sakura_sky	1
+windows	data/app.so	6.2 mldsa65Verify	1
+windows	data/app.so	6.2 finalmask	1
+windows	data/app.so	6.2 dialerProxy	1
+windows	data/app.so	6.2 hysteriaSettings	1
+windows	data/app.so	6.2 xtls-rprx-vision	1
+windows	data/app.so	6.2 UseIP	1
+windows	data/app.so	6.2 tun-other-vpn	1
+windows	data/app.so	6.2 outside-vpn	1
+windows	data/app.so	6.2 chain-	1
+windows	data/app.so	6.2 adsrvr.org	1
+windows	data/app.so	6.2 criteo.com	1
+windows	data/app.so	6.2 criteo.net	1
+windows	data/app.so	6.2 outbrain.com	1
+windows	data/app.so	6.2 rubiconproject.com	1
+windows	data/app.so	6.2 scorecardresearch.com	1
+windows	data/app.so	6.2 geoip:ir	1
+windows	data/app.so	6.2 geosite:ir	1
+windows	data/app.so	6.2 com.idamob.tinkoff.	1
+windows	data/app.so	6.2 com.wildberries.	0
+windows	data/app.so	6.2 com.deliveryclub	1
+windows	data/app.so	6.2 QuickConnectActivity	0
+windows	data/app.so	6.2 asking_consent	0
+windows	data/app.so	6.2 native.log	0
+windows	data/app.so	6.2 /proc/self/fd	0
+windows	data/app.so	6.2 172.19.0.1	1
+windows	data/app.so	6.2 172.19.0.2	0
+windows	data/app.so	6.2 CRASH_NATIVE	0
+windows	data/app.so	6.2 DEPENDENCY_DIED	0
+windows	data/app.so	6.2 EXCESSIVE_RESOURCE_USAGE	0
+windows	data/app.so	6.2 EXIT_SELF	0
+windows	data/app.so	6.2 INITIALIZATION_FAILURE	0
+windows	data/app.so	6.2 LOW_MEMORY	0
+windows	data/app.so	6.2 PERMISSION_CHANGE	0
+windows	data/app.so	6.2 SIGNALED	0
+windows	data/app.so	6.2 appDetails	1
+windows	data/app.so	text Отправить журнал файлом	1
+windows	data/app.so	text Не удалось скачать обновление	0
+windows	data/app.so	text onClick: service never got the start (live=	0
+windows	data/app.so	2.3 PROCESS-NAME,keqrnel.exe,DIRECT	0
+windows	data/app.so	2.3 foreach ($name in @('will', 'keqrnel', 'mihomo', 'xray', 'sing-box'))	0
+windows	data/app.so	6.2 distinct ARB candidates	685
+windows	data/app.so	6.2 distinct ARB strings	92
+windows	data/app.so	6.2 strings >=40 chars	2
+windows	data/app.so	6.2 long phrase	Красить значки серверов без флага в цвет темы
+windows	data/app.so	6.2 long phrase	Показывать время подключения в уведомлении
+windows	will.exe	sha256	aa89188f1cc51638686f625fe7a3af1ca1856e5c3389f9017df59d19dfb50711
+windows	will.exe	2.1 package:will/	0
+windows	will.exe	2.2 ZipPieceDownload	0
+windows	will.exe	2.2 ZipLayout	0
+windows	will.exe	2.2 ZipEnd	0
+windows	will.exe	2.2 getInstalledApk	0
+windows	will.exe	2.2 UpdateDownloadService	0
+windows	will.exe	2.2 nativeAvoidEfficiencyCores	0
+windows	will.exe	2.2 avoidEfficiencyCores	0
+windows	will.exe	2.2 cpuinfo_max_freq	0
+windows	will.exe	2.2 sched_setaffinity	0
+windows	will.exe	2.2 qs_direct_start_blocked_on_v2	0
+windows	will.exe	2.2 startAcceptedAt	0
+windows	will.exe	2.2 appLogShareFile	0
+windows	will.exe	2.2 startUpdateDownload	0
+windows	will.exe	2.2 updateDownloadProgress	0
+windows	will.exe	2.2 stopUpdateDownload	0
+windows	will.exe	2.2 cancelUpdateNotice	0
+windows	will.exe	2.2 showUpdateNotice	0
+windows	will.exe	2.3 LegacyNames	0
+windows	will.exe	2.3 keqdis_	0
+windows	will.exe	2.3 keqtun0	0
+windows	will.exe	2.3 keqrnel.exe	0
+windows	will.exe	2.3 wireproxy.exe	0
+windows	will.exe	2.3 ApplySystemProxy	0
+windows	will.exe	2.3 WriteConnectionSettingsBlob	0
+windows	will.exe	2.3 libxray.so	0
+windows	will.exe	2.3 libmihomo.so	0
+windows	will.exe	6.2 lavender_milk	0
+windows	will.exe	6.2 pumpkin_night	0
+windows	will.exe	6.2 sakura_sky	0
+windows	will.exe	6.2 mldsa65Verify	0
+windows	will.exe	6.2 finalmask	0
+windows	will.exe	6.2 dialerProxy	0
+windows	will.exe	6.2 hysteriaSettings	0
+windows	will.exe	6.2 xtls-rprx-vision	0
+windows	will.exe	6.2 UseIP	0
+windows	will.exe	6.2 tun-other-vpn	0
+windows	will.exe	6.2 outside-vpn	0
+windows	will.exe	6.2 chain-	0
+windows	will.exe	6.2 adsrvr.org	0
+windows	will.exe	6.2 criteo.com	0
+windows	will.exe	6.2 criteo.net	0
+windows	will.exe	6.2 outbrain.com	0
+windows	will.exe	6.2 rubiconproject.com	0
+windows	will.exe	6.2 scorecardresearch.com	0
+windows	will.exe	6.2 geoip:ir	0
+windows	will.exe	6.2 geosite:ir	0
+windows	will.exe	6.2 com.idamob.tinkoff.	0
+windows	will.exe	6.2 com.wildberries.	0
+windows	will.exe	6.2 com.deliveryclub	0
+windows	will.exe	6.2 QuickConnectActivity	0
+windows	will.exe	6.2 asking_consent	0
+windows	will.exe	6.2 native.log	0
+windows	will.exe	6.2 /proc/self/fd	0
+windows	will.exe	6.2 172.19.0.1	0
+windows	will.exe	6.2 172.19.0.2	0
+windows	will.exe	6.2 CRASH_NATIVE	0
+windows	will.exe	6.2 DEPENDENCY_DIED	0
+windows	will.exe	6.2 EXCESSIVE_RESOURCE_USAGE	0
+windows	will.exe	6.2 EXIT_SELF	0
+windows	will.exe	6.2 INITIALIZATION_FAILURE	0
+windows	will.exe	6.2 LOW_MEMORY	0
+windows	will.exe	6.2 PERMISSION_CHANGE	0
+windows	will.exe	6.2 SIGNALED	0
+windows	will.exe	6.2 appDetails	0
+windows	will.exe	text Отправить журнал файлом	0
+windows	will.exe	text Не удалось скачать обновление	0
+windows	will.exe	text onClick: service never got the start (live=	0
+windows	will.exe	2.3 PROCESS-NAME,keqrnel.exe,DIRECT	0
+windows	will.exe	2.3 foreach ($name in @('will', 'keqrnel', 'mihomo', 'xray', 'sing-box'))	0
+windows	will.exe	2.4 All rights reserved.	0
+windows	will.exe	2.4 Copyright (C) 2026 space.willvpn. All rights reserved.	0
+windows	data/flutter_assets/NOTICES.Z	sha256	c436d4cf8fe854db78a7008ef3409f3613758034d5c77c4823d49aa688736a09
+windows	data/flutter_assets/NOTICES.Z	2.4 GNU GENERAL PUBLIC LICENSE	0
+windows	data/flutter_assets/NOTICES.Z	2.4 GNU AFFERO GENERAL PUBLIC LICENSE	0
+windows	data/flutter_assets/assets/licenses/will-core.txt	sha256	f299841b913ee35749608e40b1293f1c8ce5a92031d46a09dbaf8049603a41e4
+windows	data/flutter_assets/assets/licenses/will-core.txt	3 shoes 0.3.6	1
+windows	data/flutter_assets/assets/licenses/will-core.txt	3 Alex Lau	1
+windows	data/flutter_assets/assets/licenses/will-core.txt	3 gotatun 0.10.2	1
+windows	data/flutter_assets/assets/licenses/will-core.txt	3 MPL-2.0	1
+windows	data/flutter_assets/assets/licenses/will-core.txt	3 https://crates.io/crates/gotatun	1
+windows	data/flutter_assets/assets/licenses/will-core.txt	3 shoes MIT (1073 bytes, LF)	1
+windows	data/flutter_assets/assets/licenses/routing.txt	sha256	a765f864ad163b9f3102fe40c96c20f412c632c185d7be046dd0796bc3e14bdf
+windows	data/flutter_assets/assets/licenses/routing.txt	2.3 keqdroid	1
+windows	data/flutter_assets/assets/fonts/Comfortaa-Variable.ttf	sha256	0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3
+windows	data/flutter_assets/assets/fonts/Montserrat-Variable.ttf	sha256	0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7
+windows	data/flutter_assets/assets/fonts/Rubik-Variable.ttf	sha256	1b3a7437ba2af80e465e773ed60c5036d1ba6ace492d89046dbcf18fb31e4e88
+windows	core/geoip.dat	sha256	fcfa957050d9ac0fa83f320487e5143baeda14e1894207b40c32ed8517a78c1c
+windows	core/geoip.dat	2.3 keqdroid 8aace267	1
+windows	core/geosite.dat	sha256	b198f4aa17e9a76f92e17c2d9873ea589b96f5fe793aa249fb6b2c11b5765912
+windows	core/geosite.dat	2.3 keqdroid 8aace267	1
+windows	data/flutter_assets/shaders/ink_sparkle.frag	2.3 shader	present
+windows	data/flutter_assets/shaders/stretch_effect.frag	2.3 shader	present
+windows	package	2.3 geoip-lite.dat	0
+windows	data/flutter_assets/assets/licenses/routing-sources.zip	sha256	29d468ba631cf606e3ed2b718ac64621254c533fc7796a576f53332fbcf3522e
+windows	routing-sources.zip/COPYING	sha256	3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+windows	routing-sources.zip/README.txt	sha256	67dd1c40b1bb27d8e73f02342783a8dde0a4e9817ae36bff059191c97c78e23c
+windows	routing-sources.zip/Re-filter-lists.license	sha256	de33de3ad1990c02d46d9320074e89a74facfe8c9592948c263f2484254d8a07
+windows	routing-sources.zip/build.py	sha256	4263762510f30dcf5792d9dbb887d3386dedcd95c3841a645269638121d16be0
+windows	routing-sources.zip/domain-list-community.license	sha256	b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2
+windows	routing-sources.zip/geoip.txt	sha256	82da4547d58099916e0bab0ebc98d8cfdfa2c3c2606cbc1d3ff996c204ca93d0
+windows	routing-sources.zip/geosite.txt	sha256	9e0e8f36b62a0233e5578f42f9691403efe9185b6d0849316201acec51d89d02
+macos	Frameworks/App.framework/Versions/A/App	sha256	e577e4605508f1b8f285b60b2f2ab4018fda82d43f2e3b01840e1a766c1fc57b
+macos	Frameworks/App.framework/Versions/A/App	2.1 package:will/	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 ZipPieceDownload	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 ZipLayout	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 ZipEnd	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 getInstalledApk	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 UpdateDownloadService	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 nativeAvoidEfficiencyCores	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 avoidEfficiencyCores	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 cpuinfo_max_freq	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 sched_setaffinity	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 qs_direct_start_blocked_on_v2	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 startAcceptedAt	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 appLogShareFile	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 startUpdateDownload	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 updateDownloadProgress	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 stopUpdateDownload	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 cancelUpdateNotice	0
+macos	Frameworks/App.framework/Versions/A/App	2.2 showUpdateNotice	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 LegacyNames	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 keqdis_	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 keqtun0	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 keqrnel.exe	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 wireproxy.exe	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 ApplySystemProxy	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 WriteConnectionSettingsBlob	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 libxray.so	0
+macos	Frameworks/App.framework/Versions/A/App	2.3 libmihomo.so	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 lavender_milk	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 pumpkin_night	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 sakura_sky	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 mldsa65Verify	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 finalmask	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 dialerProxy	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 hysteriaSettings	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 xtls-rprx-vision	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 UseIP	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 tun-other-vpn	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 outside-vpn	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 chain-	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 adsrvr.org	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 criteo.com	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 criteo.net	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 outbrain.com	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 rubiconproject.com	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 scorecardresearch.com	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 geoip:ir	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 geosite:ir	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 com.idamob.tinkoff.	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 com.wildberries.	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 com.deliveryclub	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 QuickConnectActivity	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 asking_consent	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 native.log	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 /proc/self/fd	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 172.19.0.1	1
+macos	Frameworks/App.framework/Versions/A/App	6.2 172.19.0.2	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 CRASH_NATIVE	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 DEPENDENCY_DIED	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 EXCESSIVE_RESOURCE_USAGE	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 EXIT_SELF	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 INITIALIZATION_FAILURE	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 LOW_MEMORY	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 PERMISSION_CHANGE	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 SIGNALED	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 appDetails	1
+macos	Frameworks/App.framework/Versions/A/App	text Отправить журнал файлом	1
+macos	Frameworks/App.framework/Versions/A/App	text Не удалось скачать обновление	0
+macos	Frameworks/App.framework/Versions/A/App	text onClick: service never got the start (live=	0
+macos	Frameworks/App.framework/Versions/A/App	6.2 distinct ARB candidates	685
+macos	Frameworks/App.framework/Versions/A/App	6.2 distinct ARB strings	85
+macos	Frameworks/App.framework/Versions/A/App	6.2 strings >=40 chars	2
+macos	Frameworks/App.framework/Versions/A/App	6.2 long phrase	Красить значки серверов без флага в цвет темы
+macos	Frameworks/App.framework/Versions/A/App	6.2 long phrase	Показывать время подключения в уведомлении
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/NOTICES.Z	sha256	2c07d5c480e21e9f34f62b07e4bd9673232e3d49f07ed65704724fde0c710eac
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/NOTICES.Z	2.4 GNU GENERAL PUBLIC LICENSE	0
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/NOTICES.Z	2.4 GNU AFFERO GENERAL PUBLIC LICENSE	0
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/will-core.txt	sha256	78e63b5b296cfcff169935740c3f8663abdd6b7785d5fefc7af991e548bdb0c3
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/will-core.txt	3 shoes 0.3.6	1
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/will-core.txt	3 Alex Lau	1
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/will-core.txt	3 gotatun 0.10.2	1
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/will-core.txt	3 MPL-2.0	1
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/will-core.txt	3 https://crates.io/crates/gotatun	1
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/will-core.txt	3 shoes MIT (1073 bytes, LF)	1
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/routing.txt	sha256	9db5c6bac59aad26b79d221851385c9d9ec749b93af07f578717ab95f9201e10
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/routing.txt	2.3 keqdroid	1
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/fonts/Comfortaa-Variable.ttf	sha256	0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/fonts/Montserrat-Variable.ttf	sha256	0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/fonts/Rubik-Variable.ttf	sha256	1b3a7437ba2af80e465e773ed60c5036d1ba6ace492d89046dbcf18fb31e4e88
+macos	Resources/geoip.dat	sha256	20eccfaf71cff88eb39b8459435880f306992a781c688328755edd977474c816
+macos	Resources/geoip.dat	2.3 keqdroid 8aace267	0
+macos	Resources/geosite.dat	sha256	bc76491d216083b5c7f629444f9af5590a63b312883fab5a5a936abe3e0f9b1e
+macos	Resources/geosite.dat	2.3 keqdroid 8aace267	0
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/shaders/ink_sparkle.frag	2.3 shader	present
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/shaders/stretch_effect.frag	2.3 shader	present
+macos	package	2.3 geoip-lite.dat	0
+macos	Frameworks/App.framework/Versions/A/Resources/flutter_assets/assets/licenses/routing-sources.zip	sha256	16f11ed83ee518918c06408bdb047b60764c753329ca299182f95b959d1537f3
+macos	routing-sources.zip/COPYING	sha256	3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+macos	routing-sources.zip/README.txt	sha256	9db5c6bac59aad26b79d221851385c9d9ec749b93af07f578717ab95f9201e10
+macos	routing-sources.zip/Re-filter-lists.license	sha256	de33de3ad1990c02d46d9320074e89a74facfe8c9592948c263f2484254d8a07
+macos	routing-sources.zip/build.py	sha256	4263762510f30dcf5792d9dbb887d3386dedcd95c3841a645269638121d16be0
+macos	routing-sources.zip/domain-list-community.license	sha256	b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2
+macos	routing-sources.zip/geoip.txt	sha256	b07891b8d27540827014b8974cf7593e67f7e038ef150b6e053c1976f6706f37
+macos	routing-sources.zip/geosite.txt	sha256	d6636aab742165dd0c6ba3574e2a7983ce173d16512adf4aeccc860cd2f545ae

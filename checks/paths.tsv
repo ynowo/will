@@ -1,0 +1,10 @@
+will_release	keqdroid	will_dart_files	keqdroid_dart_files	matching_paths	byte_identical_at_matching_paths
+android-1.3.19	gist	67	274	lib/main.dart	0
+android-1.3.19	base	67	274	lib/main.dart	0
+android-1.3.19	latest	67	347	lib/main.dart	0
+windows-1.4.14	gist	99	274	lib/main.dart	0
+windows-1.4.14	base	99	274	lib/main.dart	0
+windows-1.4.14	latest	99	347	lib/main.dart	0
+macos-1.4.9	gist	88	274	lib/main.dart	0
+macos-1.4.9	base	88	274	lib/main.dart	0
+macos-1.4.9	latest	88	347	lib/main.dart	0

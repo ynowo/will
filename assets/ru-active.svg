@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="44" viewBox="0 0 146 44">
+  <title>Русский</title>
+  <rect x="0.5" y="0.5" width="145" height="43" rx="10" fill="#1756bc" stroke="#164fac"/>
+  <defs><clipPath id="flag"><rect width="30" height="20" rx="3"/></clipPath></defs>
+  <g transform="translate(13 12)">
+    <g clip-path="url(#flag)"><rect width="30" height="20" fill="#fff"/><path fill="#124db2" d="M0 6.6667h30v6.6667H0z"/><path fill="#e13940" d="M0 13.3333h30V20H0z"/></g>
+    <rect width="30" height="20" rx="3" stroke="#111827" stroke-opacity=".14" fill="none"/>
+  </g>
+  <text x="52" y="27.25" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15.5">Русский</text>
+  <path d="m121 22 4 4 8-9" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

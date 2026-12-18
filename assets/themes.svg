@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="210" viewBox="0 0 848 210" role="img" aria-labelledby="title description">
+  <title id="title">Sakura / Milky Lavender</title>
+  <desc id="description">ColorScheme.surface · will / keqdroid 0.33.0 · light / dark</desc>
+  <style>
+    .title { font-size: 19px; font-weight: 600; }
+    .minor { fill: #57606a; font-size: 14px; }
+    .panel { fill: #fff; stroke: #d0d7de; }
+  </style>
+  <rect x=".5" y=".5" width="847" height="209" rx="6" class="panel"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#24292f">
+    <g text-anchor="middle">
+      <text class="title" x="326" y="35">Sakura</text>
+      <text class="title" x="664" y="35">Milky Lavender</text>
+    </g>
+    <text class="title" x="24" y="91">will</text>
+    <text class="title" x="24" y="151">keqdroid</text>
+    <text class="minor" x="24" y="172">0.33.0</text>
+    <g text-anchor="middle">
+      <rect x="166" y="53" width="160" height="64" fill="#FCF3F6"/>
+      <rect x="326" y="53" width="160" height="64" fill="#1A0E12"/>
+      <rect x="166" y="121" width="160" height="64" fill="#FFF4F8"/>
+      <rect x="326" y="121" width="160" height="64" fill="#251721"/>
+      <text fill="#24292f" font-family="Menlo, Consolas, monospace" x="246" y="91">#FCF3F6</text>
+      <text fill="#ffffff" font-family="Menlo, Consolas, monospace" x="406" y="91">#1A0E12</text>
+      <text fill="#24292f" font-family="Menlo, Consolas, monospace" x="246" y="159">#FFF4F8</text>
+      <text fill="#ffffff" font-family="Menlo, Consolas, monospace" x="406" y="159">#251721</text>
+      <rect x="504" y="53" width="160" height="64" fill="#F6F4FB"/>
+      <rect x="664" y="53" width="160" height="64" fill="#120F19"/>
+      <rect x="504" y="121" width="160" height="64" fill="#F7F3FE"/>
+      <rect x="664" y="121" width="160" height="64" fill="#1F1930"/>
+      <text fill="#24292f" font-family="Menlo, Consolas, monospace" x="584" y="91">#F6F4FB</text>
+      <text fill="#ffffff" font-family="Menlo, Consolas, monospace" x="744" y="91">#120F19</text>
+      <text fill="#24292f" font-family="Menlo, Consolas, monospace" x="584" y="159">#F7F3FE</text>
+      <text fill="#ffffff" font-family="Menlo, Consolas, monospace" x="744" y="159">#1F1930</text>
+    </g>
+  </g>
+</svg>
